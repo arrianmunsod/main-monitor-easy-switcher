@@ -60,3 +60,16 @@ Only run scripts you have read and trust.
 2. Exit from the tray icon.
 3. Delete `MonitorToggle.ps1` and `%APPDATA%\MonitorToggle.json`.
 
+## Development Note
+
+AI-assisted development. The code was reviewed and tested by the author.
+
+---
+
+<p align="center">
+  <a href="https://github.com/arrianmunsod">
+    <strong>← BACK TO ARRIAN'S GITHUB PROFILE</strong>
+  </a>
+  <br>
+  <sub>Explore more projects, scripts, and technical documentation.</sub>
+</p>
